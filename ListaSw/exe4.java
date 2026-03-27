@@ -47,7 +47,7 @@ public class exe4
                 System.out.println("Novo Saldo : R$" + saldo);
                 break;
             case 3:
-                System.out.println("Limite : R$" + limite);
+                System.out.println("Limite : %.2f R$" + limite);
         }
     }
 }
